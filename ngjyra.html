@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Funksion i thjeshtë</title>
+</head>
+<body>
+
+<h2>Kliko butonin për të ndryshuar ngjyrën</h2>
+
+<button id="butoni">Ndrysho ngjyrën</button>
+
+<script>
+document.getElementById("butoni").onclick = () => {
+    // Gjeneron një ngjyrë të rastësishme me 6 shifra
+    const ngjyra = '#' + Math.floor(Math.random()*16777215)
+        .toString(16)
+        .padStart(6, '0');
+
+    document.body.style.backgroundColor = ngjyra;
+};
+</script>
+
+</body>
+</html>
